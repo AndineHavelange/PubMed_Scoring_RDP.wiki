@@ -5,7 +5,7 @@ _The grade for the resource as automatically determined by the criteria violatio
 
 #### Description 
 _A full description of the resource from the resource itself, if possible._ \
-PubMed is a free resource developed and maintained by the National Center for Biotechnology Information (NCBI) at the National Library of Medicine® (NLM). PubMed comprises more than 27 million citations for biomedical literature from MEDLINE, life science journals, and online books. Citations includes abstract and may include links to full-text content from PubMed Central and publisher web sites
+PubMed is a free resource developed and maintained by the National Center for Biotechnology Information (NCBI) at the National Library of Medicine® (NLM). PubMed comprises more than 27 million citations for biomedical literature from MEDLINE, life science journals, and online books. Citation may include abstracts and links to full-text content from PubMed Central and publisher web sites
 
 
 #### Last curated
