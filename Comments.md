@@ -3,14 +3,17 @@
 #### Grade
 _The grade for the resource as automatically determined by the criteria violations._
 
-#### Description
-_A full description of the resource from the resource itself, if possible._
+#### Description 
+_A full description of the resource from the resource itself, if possible._ \
+PubMed is a free resource developed and maintained by the National Center for Biotechnology Information (NCBI) at the National Library of Medicine® (NLM). PubMed comprises more than 27 million citations for biomedical literature from MEDLINE, life science journals, and online books. Citations includes abstract and may include links to full-text content from PubMed Central and publisher web sites
+
 
 #### Last curated
 _(Optional) The ISO 8601 date of when the resource was last curated._
 
 #### Location
-_URL for the resource._
+_URL for the resource._ \
+<https://www.ncbi.nlm.nih.gov/pubmed/>
 
 #### Source type
 _(Optional) How the resource relates to the data it contains. Current allowable entries are: "unknown", "repository", "source", "integrator", and "warehouse"._
