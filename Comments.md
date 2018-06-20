@@ -1,7 +1,8 @@
 # PubMed 
 
 #### Grade
-_The grade for the resource as automatically determined by the criteria violations._
+_The grade for the resource as automatically determined by the criteria violations._\
+3.5
 
 #### Description 
 _A full description of the resource from the resource itself, if possible._ \
@@ -22,15 +23,15 @@ integrator
 
 #### Curation status
 _Whether or not annotation is complete on this resource. Current allowable entries are: "complete", "incomplete", and "nonpublic"._\
-Complete
+complete
 
 #### Field
 _The area of research for the resource._\
-Biomedical
+biomedical
 
 #### Type
 _The type of data the resource contains._\
-Citations for literature, which may include abstracts and links to full-text content 
+citations for literature, which may include abstracts and links to full-text content 
 
 #### Categories
 _(Optional) Tags to describe the resource and its data._\
@@ -41,14 +42,17 @@ abstracts
 
 #### Access
 _(Optional) Links to the resource's data._\
-[API](https://www.ncbi.nlm.nih.gov/pmc/tools/developers/)
+[API](https://www.ncbi.nlm.nih.gov/pmc/tools/developers/)\
+[Baseline](ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline)\
+[Update Files](ftp://ftp.ncbi.nlm.nih.gov/pubmed/updatefiles)
 
 #### License
-_The license that is used by the resource. We use SPDX where we can or: "inconsistent", "public domain", "unlicensed", "all rights reserved", or "custom"._
+_The license that is used by the resource. We use SPDX where we can or: "inconsistent", "public domain", "unlicensed", "all rights reserved", or "custom"._\
 custom 
 
 #### License type
-_The type of license that is being used. This will be to define compatible data pools in the future; we only use the grossest terms now. If it is not known "unknown" is used. Current possible values are: "unknown", "unlicensed", "copyleft", "permissive", "public domain", "copyright", "restrictive", or "private pool"._
+_The type of license that is being used. This will be to define compatible data pools in the future; we only use the grossest terms now. If it is not known "unknown" is used. Current possible values are: "unknown", "unlicensed", "copyleft", "permissive", "public domain", "copyright", "restrictive", or "private pool"._\
+unknown. Indeed, the PubMe's license itself is permissive in that it allows for the reuse, transformation and redistribution of the data in PubMed. But some abstracts are protected by copyrigth, which PubMed does not own, so, in actual facts, part of PubMed's data is under a copyright license.  
 
 #### License location
 [ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/README.txt](ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/README.txt)
@@ -61,13 +65,18 @@ false
 #### Issues
 _(Optional) Structured issues with the license. For every issue discovered with a resource, there should be a corresponding item in the license-issues field that marks the /exact/ violation, along with any comments. This field can be used by resources as the first step to improvement, as well as clarify any surrounding circumstances. Any issues or thoughts about a resource that do not slot into one of the criteria violations can go into the license-commentary field._\
 [Criteria A.2.2](http://reusabledata.org/criteria.html#criteria-A.2.2): custom license\
-[Criteria B.1](http://reusabledata.org/criteria.html#criteria-B.1)
+[Criteria B.1](http://reusabledata.org/criteria.html#criteria-B.1): given that some of the abstracts are protected by copyright, a written permission of the copyright owner is required for reuse of those abstract (and NLM does not claim the copyright on the abstracts). \
+[Criteria B.2.1](http://reusabledata.org/criteria.html#criteria-B.2.1): idem as for B.1\
+[Criteria B.2.2](http://reusabledata.org/criteria.html#criteria-B.2.2): the PubMed Central (PMC) Open Access (OA) Subset is a part of the total collection of articles in PMC (PMC is an electronic archive of full-text journal articles, offering free access to its contents; PMC contains more than 3 million articles, most of which have a corresponding entry in PubMed). The articles in the OA Subset are made available under a Creative Commons or similar license that generally allows more liberal redistribution and reuse than a traditional copyrighted work. A specific search filter exists to have access to this kind of citations/abstracts (see [OA Subset](https://www.ncbi.nlm.nih.gov/pmc/tools/openftlist/#search-by-license)). This is however only possible for data in PMC but not for all data in PubMed.\
 
 
 
 #### Commentary
 _(Optional) Further commentary on the license, possibly including the though process of the curations and things like locations of additional licenses._\
-[Criteria A](http://reusabledata.org/criteria.html#criteria-A): finding the terms and conditions of reuse of PubMed data is quite uneasy. Finding them requires to actively look for them (you need to  follow the path _PubMED FAQs_ -> _How can I download PubMed?_ -> _Terms and Conditions_). 
+[Criteria A](http://reusabledata.org/criteria.html#criteria-A): finding the terms and conditions of reuse of PubMed data is quite uneasy: finding them requires to actively look for them (you need to  follow the path _PubMED FAQs_ -> _How can I download PubMed?_ -> _Terms and Conditions_).\
+[Criteria C.1](http://reusabledata.org/criteria.html#criteria-C.1): SPARQL dump\
+[Criteria C.2](http://reusabledata.org/criteria.html#criteria-C.2): unprotected HTTP/S access for an API or downloads\
+General: the terms and conditions of reuse clearly state that "users of the data should acknowledge NLM as the source of the data in a clear and conspicuous manner", which might stand in contradiction with the fact that some of the abstract are protected by copyright owned by the authors or publishers of the paper's abstract. Indeed, NLM clearly states that it does not own the copyritgh of the abstract and, by looking at the [procedure for submitting a citation to PubMed](https://www.ncbi.nlm.nih.gov/pubmed/management/help/submitting/), it does not seem that NLM has the explicit permission to reuse those abstracts. 
 
 
 #### Controversial
