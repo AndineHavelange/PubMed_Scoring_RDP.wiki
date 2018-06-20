@@ -52,7 +52,7 @@ custom
 
 #### License type
 _The type of license that is being used. This will be to define compatible data pools in the future; we only use the grossest terms now. If it is not known "unknown" is used. Current possible values are: "unknown", "unlicensed", "copyleft", "permissive", "public domain", "copyright", "restrictive", or "private pool"._\
-unknown. Indeed, the PubMe's license itself is permissive in that it allows for the reuse, transformation and redistribution of the data in PubMed. But some abstracts are protected by copyrigth, which PubMed does not own, so, in actual facts, part of PubMed's data is under a copyright license.  
+unknown. Indeed, the PubMe's license itself is permissive in that it allows for the reuse, transformation and redistribution of the data in PubMed. But some abstracts are protected by copyrigth, which PubMed does not own, so, in actual facts, part of PubMed's data is under a copyright license. This creates a hybrid situation. 
 
 #### License location
 [ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/README.txt](ftp://ftp.ncbi.nlm.nih.gov/pubmed/baseline/README.txt)
